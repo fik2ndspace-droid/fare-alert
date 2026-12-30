@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">Fare Alert</string>
+  <string name="accessibility_service_description">Reads fare and destination text in the Lalamove Driver app to show matching alerts. It does not tap or accept jobs.</string>
+</resources>
